@@ -85,16 +85,16 @@
 <p align="left">
   <!--START_SECTION:activity-->
 <ol>
-<li>🔀 Merged PR #591 in <a href="https://github.com/TheDanniCraft/clipify/pull/591">TheDanniCraft/clipify</a></li>
-<li>🎉 Created a new branch fix/identity-consent in <a href="https://github.com/TheDanniCraft/clipify/tree/fix/identity-consent">TheDanniCraft/clipify</a></li>
-<li>📥 Opened PR #591 in <a href="https://github.com/TheDanniCraft/clipify/pull/591">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/datadeal/commit/d505df12688c95f8ade3dd2183f60c40d9c72f96">TheDanniCraft/datadeal</a></li>
-<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/datadeal/commit/b3798b1977ed38c0f4127aa3fe3a54027ec3f35d">TheDanniCraft/datadeal</a></li>
-<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/datadeal/commit/4ad773f0fe78fda35a279981553ec57a300a0902">TheDanniCraft/datadeal</a></li>
-<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/datadeal/commit/e36590dcf3a317c1f2158fb4ac49983405c4add8">TheDanniCraft/datadeal</a></li>
-<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/datadeal/commit/da686c13571ded59a047975f77aed0dedd84cd13">TheDanniCraft/datadeal</a></li>
-<li>🗑️ Deleted a branch fix/mcp-tool-descriptions in <a href="https://github.com/TheDanniCraft/clipify">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/datadeal/commit/af736bbdd12c972536ef1bc91b48de593b58c53f">TheDanniCraft/datadeal</a></li>
+<li>📝 Committed to fix/identity-consent in <a href="https://github.com/TheDanniCraft/clipify/commit/4d2ec8f34bfdb581afa2afb357815c0b2e4bc0ca">TheDanniCraft/clipify</a></li>
+<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/datadeal/commit/b7584a2ce1a3412d20f67ac62804c07f5c855131">TheDanniCraft/datadeal</a></li>
+<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/datadeal/commit/3ba1628302d76d9923032b1c53057cc871d93850">TheDanniCraft/datadeal</a></li>
+<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/datadeal/commit/9e33682bbcd1906e9ca0f9bd0b9e06b76a6ae7a6">TheDanniCraft/datadeal</a></li>
+<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/clipify/commit/440de18d6a7156c6f9671ad5c0870f686418aeda">TheDanniCraft/clipify</a></li>
+<li>📝 Committed to feat/viewer-experience in a private repository</li>
+<li>🗑️ Deleted a branch fix/identity-consent in <a href="https://github.com/TheDanniCraft/clipify">TheDanniCraft/clipify</a></li>
+<li>📥 Opened PR in a private repository</li>
+<li>📥 Opened PR in a private repository</li>
+<li>🚀 Published release v4.6.10 in <a href="https://github.com/TheDanniCraft/clipify/releases/tag/v4.6.10">TheDanniCraft/clipify</a></li>
 </ol>
 <!--END_SECTION:activity-->
 </p>

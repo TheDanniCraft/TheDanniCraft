@@ -85,16 +85,16 @@
 <p align="left">
   <!--START_SECTION:activity-->
 <ol>
-<li>📝 Committed to fix/identity-consent in <a href="https://github.com/TheDanniCraft/clipify/commit/4d2ec8f34bfdb581afa2afb357815c0b2e4bc0ca">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/datadeal/commit/b7584a2ce1a3412d20f67ac62804c07f5c855131">TheDanniCraft/datadeal</a></li>
-<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/datadeal/commit/3ba1628302d76d9923032b1c53057cc871d93850">TheDanniCraft/datadeal</a></li>
-<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/datadeal/commit/9e33682bbcd1906e9ca0f9bd0b9e06b76a6ae7a6">TheDanniCraft/datadeal</a></li>
-<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/clipify/commit/440de18d6a7156c6f9671ad5c0870f686418aeda">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to feat/viewer-experience in a private repository</li>
-<li>🗑️ Deleted a branch fix/identity-consent in <a href="https://github.com/TheDanniCraft/clipify">TheDanniCraft/clipify</a></li>
-<li>📥 Opened PR in a private repository</li>
-<li>📥 Opened PR in a private repository</li>
-<li>🚀 Published release v4.6.10 in <a href="https://github.com/TheDanniCraft/clipify/releases/tag/v4.6.10">TheDanniCraft/clipify</a></li>
+<li>🎉 Created a new branch fix/voting-page-media-and-categories in a private repository</li>
+<li>📝 Committed to feat/viewer-login-page in a private repository</li>
+<li>🎉 Created a new branch fix/twitch-viewer-separate-account in a private repository</li>
+<li>🎉 Created a new branch feat/viewer-login-page in a private repository</li>
+<li>🗑️ Deleted a branch fix/cs2-ignore-replays in a private repository</li>
+<li>📝 Committed to master in a private repository</li>
+<li>🎉 Created a new branch fix/viewer-polish-audit in a private repository</li>
+<li>🗑️ Deleted a branch renovate/github-actions/daily-non-major in <a href="https://github.com/TheDanniCraft/clipify">TheDanniCraft/clipify</a></li>
+<li>🎉 Created a new branch feat/155-hide-private-repo-activity in <a href="https://github.com/TheDanniCraft/activity-log/tree/feat/155-hide-private-repo-activity">TheDanniCraft/activity-log</a></li>
+<li>🔀 Merged PR #593 in <a href="https://github.com/TheDanniCraft/clipify/pull/593">TheDanniCraft/clipify</a></li>
 </ol>
 <!--END_SECTION:activity-->
 </p>

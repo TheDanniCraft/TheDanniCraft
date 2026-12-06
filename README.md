@@ -85,16 +85,16 @@
 <p align="left">
   <!--START_SECTION:activity-->
 <ol>
-<li>📥 Opened PR #90 in <a href="https://github.com/payloadbay/payloadbay/pull/90">payloadbay/payloadbay</a></li>
-<li>🏷️ Added a label to issue #89 in <a href="https://github.com/payloadbay/payloadbay/issues/89">payloadbay/payloadbay</a></li>
-<li>🏷️ Added a label to issue #89 in <a href="https://github.com/payloadbay/payloadbay/issues/89">payloadbay/payloadbay</a></li>
-<li>🆕 Opened issue #89 in <a href="https://github.com/payloadbay/payloadbay/issues/89">payloadbay/payloadbay</a></li>
-<li>🏷️ Added a label to PR #86 in <a href="https://github.com/payloadbay/payloadbay/pull/86">payloadbay/payloadbay</a></li>
-<li>📝 Committed to feat/6-rebuild-site-real-screenshots in <a href="https://github.com/payloadbay/website/commit/dd7b252598a3d8d1e3025db3cf47298b3584801c">payloadbay/website</a></li>
-<li>🏷️ Added a label to PR #88 in <a href="https://github.com/payloadbay/payloadbay/pull/88">payloadbay/payloadbay</a></li>
-<li>🗣 Commented on PR #88 in <a href="https://github.com/payloadbay/payloadbay/issues/88#issuecomment-7442019655">payloadbay/payloadbay</a></li>
-<li>📥 Opened PR #88 in <a href="https://github.com/payloadbay/payloadbay/pull/88">payloadbay/payloadbay</a></li>
-<li>🏷️ Added a label to PR #87 in <a href="https://github.com/payloadbay/payloadbay/pull/87">payloadbay/payloadbay</a></li>
+<li>🏷️ Added a label to PR #103 in <a href="https://github.com/payloadbay/payloadbay/pull/103">payloadbay/payloadbay</a></li>
+<li>📥 Opened PR #103 in <a href="https://github.com/payloadbay/payloadbay/pull/103">payloadbay/payloadbay</a></li>
+<li>🗣 Commented on issue #92 in <a href="https://github.com/payloadbay/payloadbay/issues/92#issuecomment-7448480829">payloadbay/payloadbay</a></li>
+<li>🏷️ Added a label to PR #102 in <a href="https://github.com/payloadbay/payloadbay/pull/102">payloadbay/payloadbay</a></li>
+<li>📥 Opened PR #102 in <a href="https://github.com/payloadbay/payloadbay/pull/102">payloadbay/payloadbay</a></li>
+<li>📝 Committed to feat/6-rebuild-site-real-screenshots in <a href="https://github.com/payloadbay/website/commit/5fce65ae9bb8bfb9632e0596ac8b6452bdfc7be1">payloadbay/website</a></li>
+<li>🗣 Commented on issue #3 in <a href="https://github.com/payloadbay/website/issues/3#issuecomment-7448248586">payloadbay/website</a></li>
+<li>❌ Closed issue #3 in <a href="https://github.com/payloadbay/website/issues/3">payloadbay/website</a></li>
+<li>🗣 Commented on issue #32 in <a href="https://github.com/payloadbay/payloadbay/issues/32#issuecomment-7448248145">payloadbay/payloadbay</a></li>
+<li>❌ Closed issue #32 in <a href="https://github.com/payloadbay/payloadbay/issues/32">payloadbay/payloadbay</a></li>
 </ol>
 <!--END_SECTION:activity-->
 </p>

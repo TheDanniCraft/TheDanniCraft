@@ -85,16 +85,16 @@
 <p align="left">
   <!--START_SECTION:activity-->
 <ol>
-<li>🗑️ Deleted a branch fix/youtube-retry-throttle in a private repository</li>
-<li>🎉 Created a new branch feat/144-crane-tunnel in <a href="https://github.com/payloadbay/payloadbay/tree/feat/144-crane-tunnel">payloadbay/payloadbay</a></li>
-<li>📝 Committed to feat/135-security-headers in <a href="https://github.com/payloadbay/payloadbay/commit/b338fc32855e5aa7b2e6dd21ac7c5f8f10542bed">payloadbay/payloadbay</a></li>
-<li>📝 Committed to feat/114-design-rework in <a href="https://github.com/payloadbay/payloadbay/commit/b46bede9f3a66f3583a23e81bab4c122c366dc87">payloadbay/payloadbay</a></li>
-<li>🎉 Created a new branch chore/127-remove-explanatory-copy in <a href="https://github.com/payloadbay/payloadbay/tree/chore/127-remove-explanatory-copy">payloadbay/payloadbay</a></li>
-<li>📝 Committed to feat/144-async-delivery in <a href="https://github.com/payloadbay/payloadbay/commit/81c324ea5de588d3d7ec522945c0be016f169afb">payloadbay/payloadbay</a></li>
-<li>📝 Committed to master in a private repository</li>
-<li>🎉 Created a new branch fix/youtube-count-quota in a private repository</li>
-<li>🔀 Merged PR #10 in <a href="https://github.com/payloadbay/crane/pull/10">payloadbay/crane</a></li>
-<li>🔀 Merged PR #139 in <a href="https://github.com/payloadbay/payloadbay/pull/139">payloadbay/payloadbay</a></li>
+<li>🎉 Created a new branch feat/12-native-distribution in <a href="https://github.com/payloadbay/crane/tree/feat/12-native-distribution">payloadbay/crane</a></li>
+<li>📝 Committed to feat/12-native-distribution in <a href="https://github.com/payloadbay/crane/commit/09eb6a16a2b3e3fab2a34eace1813518cff71a9c">payloadbay/crane</a></li>
+<li>🔀 Merged PR in a private repository</li>
+<li>🔀 Merged PR #151 in <a href="https://github.com/payloadbay/payloadbay/pull/151">payloadbay/payloadbay</a></li>
+<li>❌ Closed issue #150 in <a href="https://github.com/payloadbay/payloadbay/issues/150">payloadbay/payloadbay</a></li>
+<li>🎉 Created a new branch refactor/140-crane-rename in <a href="https://github.com/payloadbay/crane/tree/refactor/140-crane-rename">payloadbay/crane</a></li>
+<li>🎉 Created a new branch docs/140-crane-naming in <a href="https://github.com/payloadbay/brand/tree/docs/140-crane-naming">payloadbay/brand</a></li>
+<li>📝 Committed to feat/118-runner-multi-target in <a href="https://github.com/payloadbay/payloadbay/commit/36dc3b87d0bf8ee92c50480bdc4b78f001a30fa6">payloadbay/payloadbay</a></li>
+<li>📝 Committed to feat/12-native-distribution in <a href="https://github.com/payloadbay/crane/commit/5fbee21dc23bc6959953ef64a5770068b0bfe661">payloadbay/crane</a></li>
+<li>🗣 Commented on PR #152 in <a href="https://github.com/payloadbay/payloadbay/issues/152#issuecomment-7551409861">payloadbay/payloadbay</a></li>
 </ol>
 <!--END_SECTION:activity-->
 </p>

@@ -85,16 +85,16 @@
 <p align="left">
   <!--START_SECTION:activity-->
 <ol>
-<li>📝 Committed to feat/144-crane-tunnel in <a href="https://github.com/payloadbay/payloadbay/commit/aab318073066ae35f846400f9e7b72f5db6f99e9">payloadbay/payloadbay</a></li>
-<li>🎉 Created a new branch fix/youtube-retry-throttle in a private repository</li>
-<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/datadeal/commit/9bd1b3d426d858402dde3cb44b5592b743dcf334">TheDanniCraft/datadeal</a></li>
-<li>🗑️ Deleted a branch feat/vote-report in a private repository</li>
-<li>📝 Committed to refactor/140-crane-rename in <a href="https://github.com/payloadbay/payloadbay/commit/467ded1e5a5f4b9afa3e62fdde97daec0bf94141">payloadbay/payloadbay</a></li>
-<li>📝 Committed to refactor/140-crane-rename in <a href="https://github.com/payloadbay/payloadbay/commit/449181bbbd3f50f855c91e2d945ede7fd6e38f05">payloadbay/payloadbay</a></li>
-<li>🗑️ Deleted a branch fix/150-ux60-toast-crane-pin in <a href="https://github.com/payloadbay/payloadbay">payloadbay/payloadbay</a></li>
-<li>🎉 Created a new branch fix/146-bound-test-lanes in <a href="https://github.com/payloadbay/payloadbay/tree/fix/146-bound-test-lanes">payloadbay/payloadbay</a></li>
-<li>📥 Opened PR #621 in <a href="https://github.com/TheDanniCraft/clipify/pull/621">TheDanniCraft/clipify</a></li>
-<li>🗣 Commented on PR #502084 in <a href="https://github.com/microsoft/winget-pkgs/issues/502084#issuecomment-7571787439">microsoft/winget-pkgs</a></li>
+<li>📝 Committed to feat/clipify-clipped in <a href="https://github.com/TheDanniCraft/clipify/commit/96b0ad85e19686794a0d704830e0bd6c59574238">TheDanniCraft/clipify</a></li>
+<li>📝 Committed to feat/clipify-clipped in <a href="https://github.com/TheDanniCraft/clipify/commit/e3a6e09c552b3a2d42565956336ced87c9180744">TheDanniCraft/clipify</a></li>
+<li>🎉 Created a new branch fix/missed-clips-after-scan-gap in <a href="https://github.com/TheDanniCraft/clipify/tree/fix/missed-clips-after-scan-gap">TheDanniCraft/clipify</a></li>
+<li>📝 Committed to claude/friendly-panini-33a3db in <a href="https://github.com/TheDanniCraft/clipify/commit/103a1f10c8da588528bb324648ec019b9250ff4e">TheDanniCraft/clipify</a></li>
+<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/clipify/commit/f8953db47eb9c5c8cb2cb2b49dab366bfea8097d">TheDanniCraft/clipify</a></li>
+<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/datadeal/commit/fcfa0028d14dbec56d09e8f88ea29cd5cdf7b91c">TheDanniCraft/datadeal</a></li>
+<li>📝 Committed to feature/creem-migration in <a href="https://github.com/TheDanniCraft/clipify/commit/147440ee7808401a252bb77cbb04fda5fb651e32">TheDanniCraft/clipify</a></li>
+<li>🗑️ Deleted a branch fix/missed-clips-after-scan-gap in <a href="https://github.com/TheDanniCraft/clipify">TheDanniCraft/clipify</a></li>
+<li>🔀 Merged PR #630 in <a href="https://github.com/TheDanniCraft/clipify/pull/630">TheDanniCraft/clipify</a></li>
+<li>📥 Opened PR #630 in <a href="https://github.com/TheDanniCraft/clipify/pull/630">TheDanniCraft/clipify</a></li>
 </ol>
 <!--END_SECTION:activity-->
 </p>

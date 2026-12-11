@@ -85,16 +85,16 @@
 <p align="left">
   <!--START_SECTION:activity-->
 <ol>
-<li>📝 Committed to feat/clipify-clipped in <a href="https://github.com/TheDanniCraft/clipify/commit/96b0ad85e19686794a0d704830e0bd6c59574238">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to feat/clipify-clipped in <a href="https://github.com/TheDanniCraft/clipify/commit/e3a6e09c552b3a2d42565956336ced87c9180744">TheDanniCraft/clipify</a></li>
-<li>🎉 Created a new branch fix/missed-clips-after-scan-gap in <a href="https://github.com/TheDanniCraft/clipify/tree/fix/missed-clips-after-scan-gap">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to claude/friendly-panini-33a3db in <a href="https://github.com/TheDanniCraft/clipify/commit/103a1f10c8da588528bb324648ec019b9250ff4e">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/clipify/commit/f8953db47eb9c5c8cb2cb2b49dab366bfea8097d">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/datadeal/commit/fcfa0028d14dbec56d09e8f88ea29cd5cdf7b91c">TheDanniCraft/datadeal</a></li>
-<li>📝 Committed to feature/creem-migration in <a href="https://github.com/TheDanniCraft/clipify/commit/147440ee7808401a252bb77cbb04fda5fb651e32">TheDanniCraft/clipify</a></li>
-<li>🗑️ Deleted a branch fix/missed-clips-after-scan-gap in <a href="https://github.com/TheDanniCraft/clipify">TheDanniCraft/clipify</a></li>
-<li>🔀 Merged PR #630 in <a href="https://github.com/TheDanniCraft/clipify/pull/630">TheDanniCraft/clipify</a></li>
-<li>📥 Opened PR #630 in <a href="https://github.com/TheDanniCraft/clipify/pull/630">TheDanniCraft/clipify</a></li>
+<li>🗑️ Deleted a branch feat/clipify-clipped in <a href="https://github.com/TheDanniCraft/clipify">TheDanniCraft/clipify</a></li>
+<li>📝 Committed to feat/clipify-clipped in <a href="https://github.com/TheDanniCraft/clipify/commit/9365a79364d554dc674c00e1439fb4aebd27a730">TheDanniCraft/clipify</a></li>
+<li>🚀 Published release v4.10.0 in <a href="https://github.com/TheDanniCraft/clipify/releases/tag/v4.10.0">TheDanniCraft/clipify</a></li>
+<li>📝 Committed to feat/clipify-clipped in <a href="https://github.com/TheDanniCraft/clipify/commit/859ce3388cad278f35a1c20bd9a535b73cc45914">TheDanniCraft/clipify</a></li>
+<li>🔀 Merged PR #621 in <a href="https://github.com/TheDanniCraft/clipify/pull/621">TheDanniCraft/clipify</a></li>
+<li>🎉 Created a new branch feat/clipify-clipped in <a href="https://github.com/TheDanniCraft/clipify/tree/feat/clipify-clipped">TheDanniCraft/clipify</a></li>
+<li>📝 Committed to fix/missed-clips-after-scan-gap in <a href="https://github.com/TheDanniCraft/clipify/commit/ca08325a85515f1ebdfc8bced2629a7862dce437">TheDanniCraft/clipify</a></li>
+<li>📝 Committed to renovate/npm/daily-non-major in <a href="https://github.com/TheDanniCraft/clipify/commit/12244f2e29685ea61cad2732de9a1e527a3020d2">TheDanniCraft/clipify</a></li>
+<li>📝 Committed to feat/clipify-clipped in <a href="https://github.com/TheDanniCraft/clipify/commit/808bad347d151ac9cff0ea870437db6fae3b708a">TheDanniCraft/clipify</a></li>
+<li>📝 Committed to master in <a href="https://github.com/payloadbay/winget-pkgs/commit/cc0cd6db54b135739658293c12a02d4fb4cd96bd">payloadbay/winget-pkgs</a></li>
 </ol>
 <!--END_SECTION:activity-->
 </p>

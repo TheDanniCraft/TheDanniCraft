@@ -85,16 +85,16 @@
 <p align="left">
   <!--START_SECTION:activity-->
 <ol>
-<li>🗑️ Deleted a branch feat/clipify-clipped in <a href="https://github.com/TheDanniCraft/clipify">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to feat/clipify-clipped in <a href="https://github.com/TheDanniCraft/clipify/commit/9365a79364d554dc674c00e1439fb4aebd27a730">TheDanniCraft/clipify</a></li>
-<li>🚀 Published release v4.10.0 in <a href="https://github.com/TheDanniCraft/clipify/releases/tag/v4.10.0">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to feat/clipify-clipped in <a href="https://github.com/TheDanniCraft/clipify/commit/859ce3388cad278f35a1c20bd9a535b73cc45914">TheDanniCraft/clipify</a></li>
-<li>🔀 Merged PR #621 in <a href="https://github.com/TheDanniCraft/clipify/pull/621">TheDanniCraft/clipify</a></li>
-<li>🎉 Created a new branch feat/clipify-clipped in <a href="https://github.com/TheDanniCraft/clipify/tree/feat/clipify-clipped">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to fix/missed-clips-after-scan-gap in <a href="https://github.com/TheDanniCraft/clipify/commit/ca08325a85515f1ebdfc8bced2629a7862dce437">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to renovate/npm/daily-non-major in <a href="https://github.com/TheDanniCraft/clipify/commit/12244f2e29685ea61cad2732de9a1e527a3020d2">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to feat/clipify-clipped in <a href="https://github.com/TheDanniCraft/clipify/commit/808bad347d151ac9cff0ea870437db6fae3b708a">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to master in <a href="https://github.com/payloadbay/winget-pkgs/commit/cc0cd6db54b135739658293c12a02d4fb4cd96bd">payloadbay/winget-pkgs</a></li>
+<li>🎉 Created a new branch feat/161-processing-on-target-groups in <a href="https://github.com/payloadbay/payloadbay/tree/feat/161-processing-on-target-groups">payloadbay/payloadbay</a></li>
+<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/clipify/commit/590c58d7d4f866dea65418bb55aa3069a5af50a6">TheDanniCraft/clipify</a></li>
+<li>📝 Committed to feat/clipify-clipped in <a href="https://github.com/TheDanniCraft/clipify/commit/1002985d5a8bad50b1b4ce1fcb82868c4c39b7b1">TheDanniCraft/clipify</a></li>
+<li>🎉 Created a new branch feat/161-ingress-scripts-for-target-groups in <a href="https://github.com/payloadbay/payloadbay/tree/feat/161-ingress-scripts-for-target-groups">payloadbay/payloadbay</a></li>
+<li>📝 Committed to feat/clipify-clipped in <a href="https://github.com/TheDanniCraft/clipify/commit/d820ce897656aeec4a08e8ae39a9b24e383cd995">TheDanniCraft/clipify</a></li>
+<li>📝 Committed to feat/clipify-clipped in <a href="https://github.com/TheDanniCraft/clipify/commit/a88dfc83734eed6cdc31fef56eb8501bbc73476c">TheDanniCraft/clipify</a></li>
+<li>📝 Committed to feat/clipify-clipped in <a href="https://github.com/TheDanniCraft/clipify/commit/297480c821b9e6c8aaea9810ef240916b9fd8365">TheDanniCraft/clipify</a></li>
+<li>📝 Committed to feat/clipify-clipped in <a href="https://github.com/TheDanniCraft/clipify/commit/9771771c7707228f91e55101c954fc7f7aac78b2">TheDanniCraft/clipify</a></li>
+<li>🗑️ Deleted a branch feat/3-heroui-website in <a href="https://github.com/payloadbay/website">payloadbay/website</a></li>
+<li>📝 Committed to feat/clipify-clipped in <a href="https://github.com/TheDanniCraft/clipify/commit/4d55542b926ec974879ce13f818288e1a84e2ae9">TheDanniCraft/clipify</a></li>
 </ol>
 <!--END_SECTION:activity-->
 </p>

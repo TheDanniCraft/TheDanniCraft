@@ -85,16 +85,16 @@
 <p align="left">
   <!--START_SECTION:activity-->
 <ol>
+<li>🗑️ Deleted a branch fix/site-links in <a href="https://github.com/payloadbay/docs">payloadbay/docs</a></li>
+<li>📝 Committed to feat/171-visual-flow-editor in <a href="https://github.com/payloadbay/payloadbay/commit/efbd842c2857cd4f72bb20643a5738590be7470c">payloadbay/payloadbay</a></li>
+<li>📝 Committed to feat/171-visual-flow-editor in <a href="https://github.com/payloadbay/payloadbay/commit/c0143cb880502d23d3a0dffef5dbcba178b402a8">payloadbay/payloadbay</a></li>
+<li>🎉 Created a new branch chore/site-links in <a href="https://github.com/payloadbay/docs/tree/chore/site-links">payloadbay/docs</a></li>
 <li>🎉 Created a new branch faceit-poll in <a href="https://github.com/TheDanniCraft/cs-stats-mcp/tree/faceit-poll">TheDanniCraft/cs-stats-mcp</a></li>
 <li>🗣 Commented on PR #9 in <a href="https://github.com/payloadbay/docs/issues/9#issuecomment-7842341306">payloadbay/docs</a></li>
 <li>❌ Closed PR #9 in <a href="https://github.com/payloadbay/docs/pull/9">payloadbay/docs</a></li>
 <li>📥 Opened PR #10 in <a href="https://github.com/payloadbay/docs/pull/10">payloadbay/docs</a></li>
 <li>📥 Opened PR #9 in <a href="https://github.com/payloadbay/docs/pull/9">payloadbay/docs</a></li>
 <li>🎉 Created a new branch feat/171-visual-flow-editor in <a href="https://github.com/payloadbay/payloadbay/tree/feat/171-visual-flow-editor">payloadbay/payloadbay</a></li>
-<li>📝 Committed to feat/169-alpha5-audit-decisions in <a href="https://github.com/payloadbay/payloadbay/commit/40bc0a792611497bfd199404f57c2342b78813eb">payloadbay/payloadbay</a></li>
-<li>📝 Committed to feat/167-ux-redesign in <a href="https://github.com/payloadbay/payloadbay/commit/d5eabb6155bbdace25e9ae9c4a70f4e1a2d9b98e">payloadbay/payloadbay</a></li>
-<li>📝 Committed to feature/creem-migration in <a href="https://github.com/TheDanniCraft/clipify/commit/63bea9448cd8798c9d9461efa89fb7c5b24f6736">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to feature/creem-migration in <a href="https://github.com/TheDanniCraft/clipify/commit/0d87e5e3f3747ccfa7b30233201a53065663b93e">TheDanniCraft/clipify</a></li>
 </ol>
 <!--END_SECTION:activity-->
 </p>

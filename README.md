@@ -85,16 +85,16 @@
 <p align="left">
   <!--START_SECTION:activity-->
 <ol>
-<li>🚀 Published release v0.1.1 in <a href="https://github.com/payloadbay/payloadbay/releases/tag/v0.1.1">payloadbay/payloadbay</a></li>
-<li>🔀 Merged PR #178 in <a href="https://github.com/payloadbay/payloadbay/pull/178">payloadbay/payloadbay</a></li>
-<li>❌ Closed issue #177 in <a href="https://github.com/payloadbay/payloadbay/issues/177">payloadbay/payloadbay</a></li>
-<li>📥 Opened PR #178 in <a href="https://github.com/payloadbay/payloadbay/pull/178">payloadbay/payloadbay</a></li>
-<li>🏷️ Added a label to issue #177 in <a href="https://github.com/payloadbay/payloadbay/issues/177">payloadbay/payloadbay</a></li>
-<li>🏷️ Added a label to issue #177 in <a href="https://github.com/payloadbay/payloadbay/issues/177">payloadbay/payloadbay</a></li>
-<li>🏷️ Added a label to issue #177 in <a href="https://github.com/payloadbay/payloadbay/issues/177">payloadbay/payloadbay</a></li>
-<li>🏷️ Added a label to issue #177 in <a href="https://github.com/payloadbay/payloadbay/issues/177">payloadbay/payloadbay</a></li>
-<li>🆕 Opened issue #177 in <a href="https://github.com/payloadbay/payloadbay/issues/177">payloadbay/payloadbay</a></li>
-<li>🚀 Published release v0.1.0 in <a href="https://github.com/payloadbay/payloadbay/releases/tag/v0.1.0">payloadbay/payloadbay</a></li>
+<li>🔀 Merged PR #180 in <a href="https://github.com/payloadbay/payloadbay/pull/180">payloadbay/payloadbay</a></li>
+<li>❌ Closed issue #179 in <a href="https://github.com/payloadbay/payloadbay/issues/179">payloadbay/payloadbay</a></li>
+<li>🏷️ Added a label to PR #180 in <a href="https://github.com/payloadbay/payloadbay/pull/180">payloadbay/payloadbay</a></li>
+<li>🏷️ Added a label to PR #180 in <a href="https://github.com/payloadbay/payloadbay/pull/180">payloadbay/payloadbay</a></li>
+<li>🏷️ Added a label to PR #180 in <a href="https://github.com/payloadbay/payloadbay/pull/180">payloadbay/payloadbay</a></li>
+<li>📥 Opened PR #180 in <a href="https://github.com/payloadbay/payloadbay/pull/180">payloadbay/payloadbay</a></li>
+<li>🏷️ Added a label to issue #179 in <a href="https://github.com/payloadbay/payloadbay/issues/179">payloadbay/payloadbay</a></li>
+<li>🏷️ Added a label to issue #179 in <a href="https://github.com/payloadbay/payloadbay/issues/179">payloadbay/payloadbay</a></li>
+<li>🏷️ Added a label to issue #179 in <a href="https://github.com/payloadbay/payloadbay/issues/179">payloadbay/payloadbay</a></li>
+<li>🆕 Opened issue #179 in <a href="https://github.com/payloadbay/payloadbay/issues/179">payloadbay/payloadbay</a></li>
 </ol>
 <!--END_SECTION:activity-->
 </p>

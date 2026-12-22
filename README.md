@@ -85,16 +85,16 @@
 <p align="left">
   <!--START_SECTION:activity-->
 <ol>
+<li>📝 Committed to feat/render-worker in <a href="https://github.com/TheDanniCraft/clipify/commit/2ea1e0d6697e0958d7a806edbd45b1ddbe4a6d8a">TheDanniCraft/clipify</a></li>
+<li>📝 Committed to feat/render-worker in <a href="https://github.com/TheDanniCraft/clipify/commit/3463ed1bd24898810cabff34c6d026c394b09de7">TheDanniCraft/clipify</a></li>
+<li>🗣 Commented on PR #649 in <a href="https://github.com/TheDanniCraft/clipify/issues/649#issuecomment-7963607579">TheDanniCraft/clipify</a></li>
+<li>❌ Closed PR #649 in <a href="https://github.com/TheDanniCraft/clipify/pull/649">TheDanniCraft/clipify</a></li>
 <li>📝 Committed to feat/affectionate-einstein-d1d417 in <a href="https://github.com/TheDanniCraft/clipify/commit/22c3c92c7d59d1a474b44c7bc9dd97938dfee9de">TheDanniCraft/clipify</a></li>
 <li>📝 Committed to feat/clip-autopost in <a href="https://github.com/TheDanniCraft/clipify/commit/9a88fbff5ebd8619e6d6d7d60ef15a2d1baf8cc5">TheDanniCraft/clipify</a></li>
 <li>🗑️ Deleted a branch renovate/npm/major-motion-dependency-update in <a href="https://github.com/TheDanniCraft/clipify">TheDanniCraft/clipify</a></li>
 <li>📝 Committed to seer/guard-runner-preview-uuid in <a href="https://github.com/TheDanniCraft/clipify/commit/ee1851a25cea2af5abed717b01c5237ef2004f93">TheDanniCraft/clipify</a></li>
 <li>❌ Closed PR #650 in <a href="https://github.com/TheDanniCraft/clipify/pull/650">TheDanniCraft/clipify</a></li>
 <li>🗣 Commented on PR #650 in <a href="https://github.com/TheDanniCraft/clipify/issues/650#issuecomment-7953296926">TheDanniCraft/clipify</a></li>
-<li>📥 Opened PR #650 in <a href="https://github.com/TheDanniCraft/clipify/pull/650">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to feat/clip-autopost in <a href="https://github.com/TheDanniCraft/clipify/commit/30154884136b501a08755770ca0716532d6da5aa">TheDanniCraft/clipify</a></li>
-<li>📥 Opened PR #649 in <a href="https://github.com/TheDanniCraft/clipify/pull/649">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to all-matches in <a href="https://github.com/TheDanniCraft/cs-stats-mcp/commit/361d8fc6951bcc7b2d9b04414a445e7558097835">TheDanniCraft/cs-stats-mcp</a></li>
 </ol>
 <!--END_SECTION:activity-->
 </p>

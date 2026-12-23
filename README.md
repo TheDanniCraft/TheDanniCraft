@@ -85,6 +85,7 @@
 <p align="left">
   <!--START_SECTION:activity-->
 <ol>
+<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/clipify/commit/806da22a602713f8ed0da05ce790efe24e3a6e0b">TheDanniCraft/clipify</a></li>
 <li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/clipify/commit/4c83b6d100d3fef981fea1df86078e23bcde737d">TheDanniCraft/clipify</a></li>
 <li>📝 Committed to feat/render-worker in <a href="https://github.com/TheDanniCraft/clipify/commit/b5fab0f188b4dfd0d7cbc96611939cf03a49fe17">TheDanniCraft/clipify</a></li>
 <li>📝 Committed to feat/clip-autopost in <a href="https://github.com/TheDanniCraft/clipify/commit/d233b603368805180ec155218a1bada2366787a3">TheDanniCraft/clipify</a></li>
@@ -94,7 +95,6 @@
 <li>📥 Opened PR #652 in <a href="https://github.com/TheDanniCraft/clipify/pull/652">TheDanniCraft/clipify</a></li>
 <li>📝 Committed to feat/clip-autopost in <a href="https://github.com/TheDanniCraft/clipify/commit/0014563db1f8ac16b4311f44db15e6de3f332b9f">TheDanniCraft/clipify</a></li>
 <li>🚀 Published release v4.13.0 in <a href="https://github.com/TheDanniCraft/clipify/releases/tag/v4.13.0">TheDanniCraft/clipify</a></li>
-<li>🔀 Merged PR #645 in <a href="https://github.com/TheDanniCraft/clipify/pull/645">TheDanniCraft/clipify</a></li>
 </ol>
 <!--END_SECTION:activity-->
 </p>

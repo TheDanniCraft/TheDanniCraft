@@ -85,16 +85,16 @@
 <p align="left">
   <!--START_SECTION:activity-->
 <ol>
-<li>📝 Committed to feat/render-worker in <a href="https://github.com/TheDanniCraft/clipify/commit/2ea1e0d6697e0958d7a806edbd45b1ddbe4a6d8a">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to feat/render-worker in <a href="https://github.com/TheDanniCraft/clipify/commit/3463ed1bd24898810cabff34c6d026c394b09de7">TheDanniCraft/clipify</a></li>
-<li>🗣 Commented on PR #649 in <a href="https://github.com/TheDanniCraft/clipify/issues/649#issuecomment-7963607579">TheDanniCraft/clipify</a></li>
-<li>❌ Closed PR #649 in <a href="https://github.com/TheDanniCraft/clipify/pull/649">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to feat/affectionate-einstein-d1d417 in <a href="https://github.com/TheDanniCraft/clipify/commit/22c3c92c7d59d1a474b44c7bc9dd97938dfee9de">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to feat/clip-autopost in <a href="https://github.com/TheDanniCraft/clipify/commit/9a88fbff5ebd8619e6d6d7d60ef15a2d1baf8cc5">TheDanniCraft/clipify</a></li>
-<li>🗑️ Deleted a branch renovate/npm/major-motion-dependency-update in <a href="https://github.com/TheDanniCraft/clipify">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to seer/guard-runner-preview-uuid in <a href="https://github.com/TheDanniCraft/clipify/commit/ee1851a25cea2af5abed717b01c5237ef2004f93">TheDanniCraft/clipify</a></li>
-<li>❌ Closed PR #650 in <a href="https://github.com/TheDanniCraft/clipify/pull/650">TheDanniCraft/clipify</a></li>
-<li>🗣 Commented on PR #650 in <a href="https://github.com/TheDanniCraft/clipify/issues/650#issuecomment-7953296926">TheDanniCraft/clipify</a></li>
+<li>🗑️ Deleted a branch feat/clip-autopost in <a href="https://github.com/TheDanniCraft/clipify">TheDanniCraft/clipify</a></li>
+<li>🚀 Published release v4.14.0 in <a href="https://github.com/TheDanniCraft/clipify/releases/tag/v4.14.0">TheDanniCraft/clipify</a></li>
+<li>🔀 Merged PR #652 in <a href="https://github.com/TheDanniCraft/clipify/pull/652">TheDanniCraft/clipify</a></li>
+<li>📥 Opened PR #652 in <a href="https://github.com/TheDanniCraft/clipify/pull/652">TheDanniCraft/clipify</a></li>
+<li>📝 Committed to feat/clip-autopost in <a href="https://github.com/TheDanniCraft/clipify/commit/0014563db1f8ac16b4311f44db15e6de3f332b9f">TheDanniCraft/clipify</a></li>
+<li>🚀 Published release v4.13.0 in <a href="https://github.com/TheDanniCraft/clipify/releases/tag/v4.13.0">TheDanniCraft/clipify</a></li>
+<li>🔀 Merged PR #645 in <a href="https://github.com/TheDanniCraft/clipify/pull/645">TheDanniCraft/clipify</a></li>
+<li>📝 Committed to feat/clip-autopost in <a href="https://github.com/TheDanniCraft/clipify/commit/0cbc2c9ebf18eb0bf7b483ce363bfba938101a23">TheDanniCraft/clipify</a></li>
+<li>📝 Committed to feat/clip-autopost in <a href="https://github.com/TheDanniCraft/clipify/commit/7c9c341b9f8de274c56fa5bd943381ad7cbabfa9">TheDanniCraft/clipify</a></li>
+<li>📝 Committed to feat/faster-ffmpeg in <a href="https://github.com/TheDanniCraft/clipify/commit/707628b41a823daa222471de0bd532f1ecde59d0">TheDanniCraft/clipify</a></li>
 </ol>
 <!--END_SECTION:activity-->
 </p>

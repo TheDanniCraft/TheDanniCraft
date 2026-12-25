@@ -85,16 +85,16 @@
 <p align="left">
   <!--START_SECTION:activity-->
 <ol>
-<li>🎉 Created a new branch fix/public-creem-prices in <a href="https://github.com/TheDanniCraft/clipify/tree/fix/public-creem-prices">TheDanniCraft/clipify</a></li>
-<li>🚀 Published release v4.14.1 in <a href="https://github.com/TheDanniCraft/clipify/releases/tag/v4.14.1">TheDanniCraft/clipify</a></li>
-<li>🔀 Merged PR #654 in <a href="https://github.com/TheDanniCraft/clipify/pull/654">TheDanniCraft/clipify</a></li>
-<li>📥 Opened PR #654 in <a href="https://github.com/TheDanniCraft/clipify/pull/654">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to master in a private repository</li>
-<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/clipify/commit/71e19c30e6a0717e701cf58ce094ffccb9b72866">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/datadeal/commit/b87ffb3077e497fd9014ac596007bacec61faec7">TheDanniCraft/datadeal</a></li>
-<li>📝 Committed to master in a private repository</li>
-<li>🏷️ Added a label to issue #181 in <a href="https://github.com/payloadbay/payloadbay/issues/181">payloadbay/payloadbay</a></li>
-<li>🏷️ Added a label to issue #181 in <a href="https://github.com/payloadbay/payloadbay/issues/181">payloadbay/payloadbay</a></li>
+<li>🏷️ Added a label to PR #648 in <a href="https://github.com/TheDanniCraft/clipify/pull/648">TheDanniCraft/clipify</a></li>
+<li>🏷️ Added a label to PR #656 in <a href="https://github.com/TheDanniCraft/clipify/pull/656">TheDanniCraft/clipify</a></li>
+<li>🏷️ Added a label to PR #646 in <a href="https://github.com/TheDanniCraft/clipify/pull/646">TheDanniCraft/clipify</a></li>
+<li>🏷️ Added a label to PR #643 in <a href="https://github.com/TheDanniCraft/clipify/pull/643">TheDanniCraft/clipify</a></li>
+<li>🚀 Published release v4.15.0 in <a href="https://github.com/TheDanniCraft/clipify/releases/tag/v4.15.0">TheDanniCraft/clipify</a></li>
+<li>🔀 Merged PR #655 in <a href="https://github.com/TheDanniCraft/clipify/pull/655">TheDanniCraft/clipify</a></li>
+<li>🎉 Created a new branch deps/december-updates in a private repository</li>
+<li>📥 Opened PR #655 in <a href="https://github.com/TheDanniCraft/clipify/pull/655">TheDanniCraft/clipify</a></li>
+<li>🎉 Created a new branch deps/december-updates in a private repository</li>
+<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/cs-stats-mcp/commit/5aac72926ea581920a3b0e9027578926459fadc9">TheDanniCraft/cs-stats-mcp</a></li>
 </ol>
 <!--END_SECTION:activity-->
 </p>

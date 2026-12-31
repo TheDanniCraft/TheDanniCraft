@@ -85,16 +85,16 @@
 <p align="left">
   <!--START_SECTION:activity-->
 <ol>
-<li>📝 Committed to feat/discord-bot-creator-pages in <a href="https://github.com/TheDanniCraft/clipify/commit/79985b14ef85eab2a2eef7ab41d528090ee63c74">TheDanniCraft/clipify</a></li>
-<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/Portfolio/commit/f9b7df51363cce7fd22f58a51bb805edbe66351d">TheDanniCraft/Portfolio</a></li>
-<li>📝 Committed to master in <a href="https://github.com/payloadbay/website/commit/448a3635ff17d825d073f289da5d008734c08257">payloadbay/website</a></li>
-<li>🗑️ Deleted a branch docs/181-editions-page in <a href="https://github.com/payloadbay/docs">payloadbay/docs</a></li>
-<li>📝 Committed to feat/discord-bot-creator-pages in <a href="https://github.com/TheDanniCraft/clipify/commit/66e9ca050e327e385230b9e1e3e5b5e77b20f1d4">TheDanniCraft/clipify</a></li>
-<li>📥 Opened PR in a private repository</li>
-<li>📥 Opened PR #194 in <a href="https://github.com/payloadbay/payloadbay/pull/194">payloadbay/payloadbay</a></li>
-<li>🎉 Created a new branch feat/181-present-editions in <a href="https://github.com/payloadbay/website/tree/feat/181-present-editions">payloadbay/website</a></li>
-<li>🔀 Merged PR #192 in <a href="https://github.com/payloadbay/payloadbay/pull/192">payloadbay/payloadbay</a></li>
-<li>🔀 Merged PR in a private repository</li>
+<li>🔀 Merged PR #17 in <a href="https://github.com/payloadbay/website/pull/17">payloadbay/website</a></li>
+<li>🏷️ Added a label to PR #17 in <a href="https://github.com/payloadbay/website/pull/17">payloadbay/website</a></li>
+<li>🏷️ Added a label to PR #199 in <a href="https://github.com/payloadbay/payloadbay/pull/199">payloadbay/payloadbay</a></li>
+<li>📥 Opened PR #17 in <a href="https://github.com/payloadbay/website/pull/17">payloadbay/website</a></li>
+<li>📥 Opened PR #199 in <a href="https://github.com/payloadbay/payloadbay/pull/199">payloadbay/payloadbay</a></li>
+<li>📝 Committed to master in a private repository</li>
+<li>🏷️ Added a label to PR #198 in <a href="https://github.com/payloadbay/payloadbay/pull/198">payloadbay/payloadbay</a></li>
+<li>🏷️ Added a label to PR #197 in <a href="https://github.com/payloadbay/payloadbay/pull/197">payloadbay/payloadbay</a></li>
+<li>📥 Opened PR #198 in <a href="https://github.com/payloadbay/payloadbay/pull/198">payloadbay/payloadbay</a></li>
+<li>📥 Opened PR #197 in <a href="https://github.com/payloadbay/payloadbay/pull/197">payloadbay/payloadbay</a></li>
 </ol>
 <!--END_SECTION:activity-->
 </p>

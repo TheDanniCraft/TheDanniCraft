@@ -1,4 +1,5 @@
 <!-- portal:top:start -->
+<p align="center"><sub>The top place in this README is free. <a href="https://donate.thedannicraft.de/top/profile">Put your logo here</a></sub></p>
 <!-- portal:top:end -->
 
 <a href="https://holopin.io/@thedannicraft" target="_blank"><img src="https://holopin.me/thedannicraft" alt="@thedannicraft's Holopin badges" /></a>
@@ -116,6 +117,10 @@
 # Sponsors
 
 <!-- portal:sponsors:start -->
+<p align="center"><strong>Backers</strong></p>
+<p align="center">
+  <a href="https://donate.thedannicraft.de/"><img src="https://donate.thedannicraft.de/readme/join.svg" alt="Become a backer or sponsor" title="Become a backer or sponsor" height="40"></a>
+</p>
 <!-- portal:sponsors:end -->
 
 ---

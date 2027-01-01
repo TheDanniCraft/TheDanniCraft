@@ -13,6 +13,21 @@ jobs:
         with:
           GITHUB_USERNAME: thedannicraft
           GITHUB_TOKEN: ${{ secrets.TOKEN }}
-          OUTPUT_STYLE: HTML
-          README_PATH: README.md
+          EVENT_LIMIT: 5
+          GROUP_EVENTS: true
+          IGNORE_EVENTS: '["CreateEvent", "DeleteEvent"]'
+          OUTPUT_MODE: card
+          CARD_PATH: readme/activity
+          SVG_STYLE: |
+            title: What I did last
+            background: "#f6ede3"
+            text: "#140c13"
+            muted: "#5b2a55"
+            border: "#b9aca9"
+            radius: 20
+            rotate: 0.5
+          SVG_CSS: |
+            .card { stroke: #fff; stroke-width: 6; filter: drop-shadow(0 2px 1px #0006); }
+            .title { font-size: 27px; font-weight: 900; }
+            .rule { stroke-dasharray: 5 5; }
           COMMIT_MESSAGE: ⚡ Update README.md with latest activity

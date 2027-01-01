@@ -1,0 +1,11 @@
+{
+  "name": "profile-readme",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "opentype.js": "^1.3.4"
+  }
+}

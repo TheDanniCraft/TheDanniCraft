@@ -13,3 +13,15 @@ jobs:
         uses: TheDanniCraft/readme-sponsors@v1
         with:
           project: profile
+          style: |
+            background: #74ddd0, #ffcb2e, #ff93c4, #e0261e, #a77ba1, #f6ede3
+            border: #ffffff
+            text: #140c13
+            rotate: -3, 6, -4, 9, -6, 5
+            size: 1.5
+            titles: false
+          css: |
+            .face { filter: drop-shadow(0 2px 1px #0006) }
+            .card { filter: drop-shadow(0 3px 2px #0006) }
+            .join .face { fill: #140c13 }
+            .plus { stroke: #fff }

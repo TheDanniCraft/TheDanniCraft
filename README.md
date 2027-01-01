@@ -2,162 +2,26 @@
 <p align="center"><sub>The top place in this README is free. <a href="https://donate.thedannicraft.de/top/profile">Put your logo here</a></sub></p>
 <!-- portal:top:end -->
 
-<a href="https://holopin.io/@thedannicraft" target="_blank"><img src="https://holopin.me/thedannicraft" alt="@thedannicraft's Holopin badges" /></a>
+<p align="center"><a href="https://thedannicraft.de"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="./readme/images/header-dark-phone.svg"><source media="(max-width: 767px)" srcset="./readme/images/header-light-phone.svg"><source media="(prefers-color-scheme: dark)" srcset="./readme/images/header-dark.svg"><img src="./readme/images/header-light.svg" alt="TheDanniCraft builds things you want to touch. Websites, apps, games, bots, tools." align="top"></picture></a></p>
 
-<h1 align="center" style="color:#cdd6f4;">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px"/><br> I'm TheDanniCraft</h1>
+<p align="center"><a href="https://thedannicraft.de"><img src="./readme/images/key-website.svg" alt="Website" align="top"></a><a href="https://blog.thedannicraft.de"><img src="./readme/images/key-blog.svg" alt="Blog" align="top"></a><a href="https://www.linkedin.com/in/thedannicraft/"><img src="./readme/images/key-linkedin.svg" alt="LinkedIn" align="top"></a><a href="https://discord.gg/f3VTeE3kaP"><img src="./readme/images/key-discord.svg" alt="Discord" align="top"></a><a href="https://youtube.com/thedannicraft"><img src="./readme/images/key-youtube.svg" alt="YouTube" align="top"></a><a href="https://twitch.tv/thedannicraft"><img src="./readme/images/key-twitch.svg" alt="Twitch" align="top"></a><a href="https://instagram.com/thedannicraft"><img src="./readme/images/key-instagram.svg" alt="Instagram" align="top"></a></p>
 
-<p align="center" width= >
-  <picture>
-    <source media="(prefers-color-scheme: dark)"  srcset="https://readme-typing-svg.demolab.com?duration=3000&pause=100&color=CDD6F4&center=true&vCenter=true&lines=a+Web+Developer;a+Game+Developer;a+Bot+Developer;a+Plugin+Developer;a+Fullstack+Developer" />
-  	<source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?duration=3000&pause=100&color=4C4F69&center=true&vCenter=true&lines=a+Web+Developer;a+Game+Developer;a+Bot+Developer;a+Plugin+Developer;a+Fullstack+Developer" />
-  	<img src="https://readme-typing-svg.demolab.com?duration=3000&pause=100&center=true&vCenter=true&color=CDD6F4&lines=a+Web+Developer;a+Game+Developer;a+Bot+Developer;a+Plugin+Developer;a+Fullstack+Developer" />
-  </picture>
-</p>
+<p align="center"><a href="https://thedannicraft.de/work"><img src="./readme/images/built.svg" alt="Things I built." align="top"></a><br><a href="https://clipify.us"><img src="./readme/images/project-clipify.svg" alt="Clipify" align="top"></a><a href="https://payloadbay.dev"><img src="./readme/images/project-payload-bay.svg" alt="Payload Bay" align="top"></a><a href="https://datadeal.app"><img src="./readme/images/project-datadeal.svg" alt="DataDeal" align="top"></a><a href="https://github.com/TheDanniCraft/activity-log"><img src="./readme/images/project-activity-log.svg" alt="Activity Log" align="top"></a><br><a href="https://widgetbee.dev"><picture><source media="(max-width: 767px)" srcset="./readme/images/project-widgetbee-phone.svg"><img src="./readme/images/project-widgetbee.svg" alt="Widgetbee" align="top"></picture></a></p>
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="30" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/discordjs/discordjs-original.svg" height="30" alt="discordjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/godot/godot-original.svg" height="30" alt="godot logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="30" alt="arduino logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eslint/eslint-original.svg" height="30" alt="eslint logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/markdown/markdown-original.svg" height="30" alt="markdown logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" height="30" alt="raspberrypi logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" height="30" alt="unity logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="30" alt="nextjs logo"  />
-</div>
+<p align="center"><a href="https://github.com/TheDanniCraft"><img src="./readme/images/live.svg" alt="Live from GitHub." align="top"></a><br><a href="https://github.com/TheDanniCraft"><img src="https://widgetbee.dev/contributions/TheDanniCraft?layout=weeks&amp;palette=f6ede3%2Cffcb2e%2C74ddd0%2Cff93c4%2Ce0261e%2Ca77ba1&amp;background=1f151e&amp;text=f6ede3&amp;border=ffffff&amp;radius=20&amp;rotate=-1.2&amp;css=.card%7Bstroke-width%3A5%3Bfilter%3Adrop-shadow%280+2px+1px+%230006%29%7D.total%7Bfill%3A%23ffcb2e%7D" width="560" alt="My contributions in the last year" align="top"></a><a href="https://github.com/TheDanniCraft/widgetbee"><img src="https://widgetbee.dev/stats/TheDanniCraft?background=ff93c4&amp;text=140c13&amp;accent=140c13&amp;border=ffffff&amp;radius=20&amp;rotate=2.5&amp;css=.card%7Bstroke-width%3A5%3Bfilter%3Adrop-shadow%280+2px+1px+%230006%29%7D" width="275" alt="Profile views" align="top"></a></p>
 
-###
-
-<img align="right" height="200" src="https://avatars.githubusercontent.com/u/66677362"  />
-
-###
-
-<p allign="left">
-  <ul>
-    <li>🔭 I’m currently working on <a href="https://github.com/thedannicraft/clipify/">Clipify</a></li>
-    <li>🌱 I’m currently learning <strong>Next.js</strong></li>
-    <li>👯 I’m looking to collaborate on <strong>every project I love and have time for</strong></li>
-    <li>🤝 I’m looking for help with <a href="https://github.com/thedannicraft/activity-log">activity-log</a> (or any other project)</li>
-    <li>👨‍💻 All of my projects are available at <a href="https://github.com/TheDanniCraft/">Github</a> or on my <a href="https://thedannicraft.de">website</a></li>
-    <li>📫 How to reach me <a href="https://n8n.thedannicraft.de/webhook/getDiscordInvite">@thedannicraft</a> on discord</li>
-    <li>⚡ Fun fact <strong>I prefer to say "coding" instead of "programming"</strong></li>
-  </ul>
-</p>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"  srcset="https://github-profile-trophy.vercel.app?username=TheDanniCraft&theme=gitdimmed&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-trophy.vercel.app?username=TheDanniCraft&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" />
-    <img src="https://github-profile-trophy.vercel.app?username=TheDanniCraft&theme=gitdimmed&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
-  </picture>
-</div>
-
-###
-
-<picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="https://streak-stats.demolab.com?user=thedannicraft&theme=github-dark&hide_border=true&mode=weekly&hide_longest_streak=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=thedannicraft&theme=github-light&hide_border=true&mode=weekly&hide_longest_streak=true" />
-  <img align="right" alt="Github Streak" src="https://streak-stats.demolab.com?user=thedannicraft&theme=github-light&hide_border=true&mode=weekly&hide_longest_streak=true" />
-</picture>
-
-<p align="left">
-  <!--START_SECTION:activity-->
-<ol>
-<li>🚀 Published release v1.0.0 in <a href="https://github.com/TheDanniCraft/activity-log/releases/tag/v1.0.0">TheDanniCraft/activity-log</a></li>
-<li>🔀 Merged PR #153 in <a href="https://github.com/TheDanniCraft/activity-log/pull/153">TheDanniCraft/activity-log</a></li>
-<li>🚀 Published release v1.0.0 in <a href="https://github.com/TheDanniCraft/widgetbee/releases/tag/v1.0.0">TheDanniCraft/widgetbee</a></li>
-<li>🔀 Merged PR #13 in <a href="https://github.com/TheDanniCraft/widgetbee/pull/13">TheDanniCraft/widgetbee</a></li>
-<li>📥 Opened PR #13 in <a href="https://github.com/TheDanniCraft/widgetbee/pull/13">TheDanniCraft/widgetbee</a></li>
-<li>🗑️ Deleted a branch chore/readme-sponsors in <a href="https://github.com/payloadbay/payloadbay">payloadbay/payloadbay</a></li>
-<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/datadeal/commit/5a2e1d8d10653b02bf7664b5324ceb1e24a0618f">TheDanniCraft/datadeal</a></li>
-<li>🔀 Merged PR #150 in <a href="https://github.com/TheDanniCraft/activity-log/pull/150">TheDanniCraft/activity-log</a></li>
-<li>❌ Closed issue #56 in <a href="https://github.com/TheDanniCraft/activity-log/issues/56">TheDanniCraft/activity-log</a></li>
-<li>❌ Closed issue #25 in <a href="https://github.com/TheDanniCraft/activity-log/issues/25">TheDanniCraft/activity-log</a></li>
-</ol>
+<!--START_SECTION:activity-->
+<p align="center"><picture><source media="(max-width: 767px)" srcset="readme/activity/top-phone.svg"><img src="readme/activity/top.svg" alt="" align="top"></picture><br><a href="https://github.com/TheDanniCraft/widgetbee/releases/tag/v1.2.0"><picture><source media="(max-width: 767px)" srcset="readme/activity/1-phone.svg"><img src="readme/activity/1.svg" alt="🚀 Published release v1.2.0 in TheDanniCraft/widgetbee, Jan 1, 2027" align="top"></picture></a><br><a href="https://github.com/TheDanniCraft/widgetbee/pull/17"><picture><source media="(max-width: 767px)" srcset="readme/activity/2-phone.svg"><img src="readme/activity/2.svg" alt="🔀 Merged PR #17 in TheDanniCraft/widgetbee, Jan 1, 2027" align="top"></picture></a><br><a href="https://github.com/TheDanniCraft/widgetbee/pull/16"><picture><source media="(max-width: 767px)" srcset="readme/activity/3-phone.svg"><img src="readme/activity/3.svg" alt="🔀 Merged PR #16 in TheDanniCraft/widgetbee, Jan 1, 2027" align="top"></picture></a><br><a href="https://github.com/TheDanniCraft/widgetbee/pull/16"><picture><source media="(max-width: 767px)" srcset="readme/activity/4-phone.svg"><img src="readme/activity/4.svg" alt="🏷️ Added a label to PR #16 in TheDanniCraft/widgetbee, Jan 1, 2027" align="top"></picture></a><br><a href="https://github.com/TheDanniCraft/widgetbee/pull/17"><picture><source media="(max-width: 767px)" srcset="readme/activity/5-phone.svg"><img src="readme/activity/5.svg" alt="📥 Opened PR #17 in TheDanniCraft/widgetbee, Jan 1, 2027" align="top"></picture></a><br><picture><source media="(max-width: 767px)" srcset="readme/activity/bottom-phone.svg"><img src="readme/activity/bottom.svg" alt="" align="top"></picture></p>
 <!--END_SECTION:activity-->
-</p>
 
-# Blog posts
-<table>
-<!-- BLOG-POST-LIST:START --><tr><td><a href="https://thedannicraft.blog/how-to-automate-your-github-readme/"><img width="140px" src="https://n8n.thedannicraft.de/webhook/bb79c6e2-3bfb-44a3-a111-f983a4410487/grabPostImage/6878fdd7970ad800016c79c0"></a></td>
-<td><a href="https://thedannicraft.blog/how-to-automate-your-github-readme/">How to automate your GitHub README:</a><br/>Oct 23, 2025</td></tr>
-<tr><td><a href="https://thedannicraft.blog/coming-soon/"><img width="140px" src="https://n8n.thedannicraft.de/webhook/bb79c6e2-3bfb-44a3-a111-f983a4410487/grabPostImage/686fd5ed3daa7a00011db439"></a></td>
-<td><a href="https://thedannicraft.blog/coming-soon/">Coming soon</a><br/>Jul 10, 2025</td></tr>
-<!-- BLOG-POST-LIST:END -->
-</table>
+<p align="center"><a href="https://github.com/TheDanniCraft?tab=repositories"><img src="https://widgetbee.dev/languages/TheDanniCraft?layout=compact&amp;count=3&amp;palette=140c13%2Ce0261e%2Cf6ede3&amp;background=ffcb2e&amp;text=140c13&amp;border=ffffff&amp;radius=20&amp;rotate=-2.5&amp;css=.card%7Bstroke-width%3A5%3Bfilter%3Adrop-shadow%280+2px+1px+%230006%29%7D" width="275" alt="The languages I write most" align="top"></a><!-- BLOG-POST-LIST:START --><a href="https://thedannicraft.blog/how-to-automate-your-github-readme/"><picture><source media="(max-width: 767px)" srcset="./readme/images/blog-phone.svg"><img src="./readme/images/blog.svg" alt="Latest blog post: How to automate your GitHub README" align="top"></picture></a><!-- BLOG-POST-LIST:END --></p>
 
-[👉 Read more on my blog!](https://blog.thedannicraft.de)
+<p align="center"><a href="https://donate.thedannicraft.de/"><picture><source media="(max-width: 767px)" srcset="./readme/images/support-phone.svg"><img src="./readme/images/support.svg" alt="Support my work" align="top"></picture></a></p>
 
-# Sponsors
+<p align="center"><a href="https://donate.thedannicraft.de/"><img src="./readme/images/backers.svg" alt="Backers." align="top"></a></p>
 
 <!-- portal:sponsors:start -->
-<p align="center"><strong>Backers</strong></p>
 <p align="center">
-  <a href="https://donate.thedannicraft.de/"><img src="https://donate.thedannicraft.de/readme/join.svg" alt="Become a backer or sponsor" title="Become a backer or sponsor" height="40"></a>
+  <a href="https://donate.thedannicraft.de/"><img src="https://donate.thedannicraft.de/readme/join.svg?background=74ddd0&#38;border=ffffff&#38;text=140c13&#38;rotate=-3&#38;css=.face+%7B+filter%3A+drop-shadow%280+2px+1px+%230006%29+%7D+.card+%7B+filter%3A+drop-shadow%280+3px+2px+%230006%29+%7D+.join+.face+%7B+fill%3A+%23140c13+%7D+.plus+%7B+stroke%3A+%23fff+%7D" alt="Become a backer or sponsor" title="Become a backer or sponsor" height="75"></a>
 </p>
 <!-- portal:sponsors:end -->
-
----
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/thedannicraft/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-  </a>
-  <a href="https://stackoverflow.com/users/15763100" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Stackoverflow&logo=stackoverflow&label=&color=FE7A16&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="stackoverflow logo"  />
-  </a>
-  <a href="https://discord.gg/f3VTeE3kaP" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  </a>
-  <a href="https://youtube.com/thedannicraft" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
-  </a>
-  <a href="https://twitch.tv/thedannicraft" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitch logo"  />
-  </a>
-  <a href="https://instagram.com/thedannicraft" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  </a>
-</div>
-
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheDanniCraft/TheDanniCraft/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TheDanniCraft/TheDanniCraft/output/github-snake.svg" />
-  <img width="100%" alt="github-snake" src="https://raw.githubusercontent.com/TheDanniCraft/TheDanniCraft/output/github-snake-dark.svg" />
-</picture>
-<div align="center">
-  <a href="https://github.com/TheDanniCraft/widgetbee">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://widgetbee.dev/stats/TheDanniCraft?theme=catppuccin-mocha" />
-      <source media="(prefers-color-scheme: light)" srcset="https://widgetbee.dev/stats/TheDanniCraft?theme=catppuccin-latte" />
-      <img src="https://widgetbee.dev/stats/TheDanniCraft?theme=catppuccin-mocha" width="210" height="144" alt="Profile views" />
-    </picture>
-  </a>
-</div>

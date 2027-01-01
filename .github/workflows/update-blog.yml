@@ -11,12 +11,30 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: gautamkrishnar/blog-post-workflow@master
+      - name: Read the newest post
+        id: blog
+        uses: gautamkrishnar/blog-post-workflow@master
         with:
           feed_list: "https://blog.thedannicraft.de/rss"
-          commit_message: "⚡ Updated with the latest blog posts"
-          committer_email: "github-actions[bot]@users.noreply.github.com"
-          committer_username: "github-actions[bot]"
-          custom_tags: "postId/guid/"
-          date_format: "mmm d, yyyy"
-          template: '<tr><td><a href="$url"><img width="140px" src="https://n8n.thedannicraft.de/webhook/bb79c6e2-3bfb-44a3-a111-f983a4410487/grabPostImage/$postId"></a></td>$newline<td><a href="$url">$title</a><br/>$date</td></tr>$newline'
+          max_post_count: 1
+          description_max_length: 100
+          disable_html_encoding: true
+          output_only: true
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Draw the card and link the post
+        run: |
+          npm ci --prefix readme --no-audit --no-fund
+          node readme/blog.mjs
+        env:
+          POSTS: ${{ steps.blog.outputs.results }}
+      - name: Save what changed
+        run: |
+          git add README.md readme/images
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "⚡ Updated with the latest blog posts"
+          git pull --rebase
+          git push

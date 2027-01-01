@@ -1,0 +1,40 @@
+<svg width="340" height="62" viewBox="0 190 340 62" xmlns="http://www.w3.org/2000/svg" role="img">
+<title>What I did last</title>
+<style>
+text { font: 16px system-ui, -apple-system, "Segoe UI", sans-serif; } .title { font-size: 22px; font-weight: 700; } .event { font-weight: 600; } .repo { font-size: 15px; }
+.card, .rule { stroke-width: 2; } .tilt { transform: rotate(0.5deg); transform-box: fill-box; transform-origin: center; }
+text { fill: #140c13; } .repo { fill: #5b2a55; } .card { fill: #f6ede3; } .card, .rule { stroke: #b9aca9; }
+@media (prefers-color-scheme: dark) { text { fill: #140c13; } .repo { fill: #5b2a55; } .card { fill: #f6ede3; } .card, .rule { stroke: #b9aca9; } }
+.card { stroke: #fff; stroke-width: 6; filter: drop-shadow(0 2px 1px #0006); } .title { font-size: 27px; font-weight: 900; } .rule { stroke-dasharray: 5 5; }
+</style>
+<g class="tilt">
+<rect class="card" x="8" y="10" width="324" height="388" rx="20"/>
+<text class="title" x="26" y="48">What I did last</text>
+<g class="row newest" transform="translate(0 0)">
+<path class="rule" d="M26 66H314"/>
+<text class="event" x="26" y="92">🚀 Published release v1.2.0</text>
+<text class="repo" x="26" y="114">TheDanniCraft/widgetbee</text>
+</g>
+<g class="row" transform="translate(0 62)">
+<path class="rule" d="M26 66H314"/>
+<text class="event" x="26" y="92">🔀 Merged PR #17</text>
+<text class="repo" x="26" y="114">TheDanniCraft/widgetbee</text>
+</g>
+<g class="row" transform="translate(0 124)">
+<path class="rule" d="M26 66H314"/>
+<text class="event" x="26" y="92">🔀 Merged PR #16</text>
+<text class="repo" x="26" y="114">TheDanniCraft/widgetbee</text>
+</g>
+<g class="row" transform="translate(0 186)">
+<path class="rule" d="M26 66H314"/>
+<text class="event" x="26" y="92">🏷️ Added a label to PR #16</text>
+<text class="repo" x="26" y="114">TheDanniCraft/widgetbee</text>
+</g>
+<g class="row" transform="translate(0 248)">
+<path class="rule" d="M26 66H314"/>
+<text class="event" x="26" y="92">📥 Opened PR #17</text>
+<text class="repo" x="26" y="114">TheDanniCraft/widgetbee</text>
+</g>
+
+</g>
+</svg>

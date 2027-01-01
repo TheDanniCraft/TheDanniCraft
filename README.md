@@ -153,11 +153,11 @@
   <img width="100%" alt="github-snake" src="https://raw.githubusercontent.com/TheDanniCraft/TheDanniCraft/output/github-snake-dark.svg" />
 </picture>
 <div align="center">
-  <a href="https://github.com/TheDanniCraft/github-widgets">
+  <a href="https://github.com/TheDanniCraft/widgetbee">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://widgets.thedannicraft.de/stats/TheDanniCraft?theme=catppuccin-mocha" />
-      <source media="(prefers-color-scheme: light)" srcset="https://widgets.thedannicraft.de/stats/TheDanniCraft?theme=catppuccin-latte" />
-      <img src="https://widgets.thedannicraft.de/stats/TheDanniCraft?theme=catppuccin-mocha" width="210" height="144" alt="Profile views" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://widgetbee.dev/stats/TheDanniCraft?theme=catppuccin-mocha" />
+      <source media="(prefers-color-scheme: light)" srcset="https://widgetbee.dev/stats/TheDanniCraft?theme=catppuccin-latte" />
+      <img src="https://widgetbee.dev/stats/TheDanniCraft?theme=catppuccin-mocha" width="210" height="144" alt="Profile views" />
     </picture>
   </a>
 </div>

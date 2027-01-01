@@ -89,16 +89,16 @@
 <p align="left">
   <!--START_SECTION:activity-->
 <ol>
-<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/clipify/commit/e1926b954af65c44140b12ac0a17c23b04af4d74">TheDanniCraft/clipify</a></li>
-<li>🗑️ Deleted a branch remove-termius in <a href="https://github.com/TheDanniCraft/TerminalWebsite">TheDanniCraft/TerminalWebsite</a></li>
-<li>🎉 Created a new branch docs/sponsors in <a href="https://github.com/TheDanniCraft/activity-log/tree/docs/sponsors">TheDanniCraft/activity-log</a></li>
-<li>🔀 Merged PR #502084 in <a href="https://github.com/microsoft/winget-pkgs/pull/502084">microsoft/winget-pkgs</a></li>
-<li>🎉 Created a new branch fix/145-editor-quick-save in <a href="https://github.com/payloadbay/payloadbay/tree/fix/145-editor-quick-save">payloadbay/payloadbay</a></li>
-<li>🔀 Merged PR #202 in <a href="https://github.com/payloadbay/payloadbay/pull/202">payloadbay/payloadbay</a></li>
-<li>🏷️ Added a label to PR #202 in <a href="https://github.com/payloadbay/payloadbay/pull/202">payloadbay/payloadbay</a></li>
-<li>📥 Opened PR #203 in <a href="https://github.com/payloadbay/payloadbay/pull/203">payloadbay/payloadbay</a></li>
-<li>📥 Opened PR #202 in <a href="https://github.com/payloadbay/payloadbay/pull/202">payloadbay/payloadbay</a></li>
-<li>🎉 Created a new branch feat/stream-deck-rewards in a private repository</li>
+<li>🚀 Published release v1.0.0 in <a href="https://github.com/TheDanniCraft/activity-log/releases/tag/v1.0.0">TheDanniCraft/activity-log</a></li>
+<li>🔀 Merged PR #153 in <a href="https://github.com/TheDanniCraft/activity-log/pull/153">TheDanniCraft/activity-log</a></li>
+<li>🚀 Published release v1.0.0 in <a href="https://github.com/TheDanniCraft/widgetbee/releases/tag/v1.0.0">TheDanniCraft/widgetbee</a></li>
+<li>🔀 Merged PR #13 in <a href="https://github.com/TheDanniCraft/widgetbee/pull/13">TheDanniCraft/widgetbee</a></li>
+<li>📥 Opened PR #13 in <a href="https://github.com/TheDanniCraft/widgetbee/pull/13">TheDanniCraft/widgetbee</a></li>
+<li>🗑️ Deleted a branch chore/readme-sponsors in <a href="https://github.com/payloadbay/payloadbay">payloadbay/payloadbay</a></li>
+<li>📝 Committed to master in <a href="https://github.com/TheDanniCraft/datadeal/commit/5a2e1d8d10653b02bf7664b5324ceb1e24a0618f">TheDanniCraft/datadeal</a></li>
+<li>🔀 Merged PR #150 in <a href="https://github.com/TheDanniCraft/activity-log/pull/150">TheDanniCraft/activity-log</a></li>
+<li>❌ Closed issue #56 in <a href="https://github.com/TheDanniCraft/activity-log/issues/56">TheDanniCraft/activity-log</a></li>
+<li>❌ Closed issue #25 in <a href="https://github.com/TheDanniCraft/activity-log/issues/25">TheDanniCraft/activity-log</a></li>
 </ol>
 <!--END_SECTION:activity-->
 </p>

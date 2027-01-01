@@ -14,27 +14,27 @@ text { fill: #140c13; } .repo { fill: #5b2a55; } .card { fill: #f6ede3; } .card,
 <text class="title" x="42" y="62">What I did last</text>
 <g class="row newest" transform="translate(0 0)">
 <path class="rule" d="M42 82H798"/>
-<text class="event" x="42" y="111">📥 Opened PR #18</text>
+<text class="event" x="42" y="111">🚀 Published release v1.2.1</text>
 <text class="repo" x="798" y="111" text-anchor="end">TheDanniCraft/widgetbee</text>
 </g>
 <g class="row" transform="translate(0 46)">
 <path class="rule" d="M42 82H798"/>
-<text class="event" x="42" y="111">📝 Committed to feat/readme-avatars</text>
-<text class="repo" x="798" y="111" text-anchor="end">a private repository</text>
+<text class="event" x="42" y="111">🔀 Merged PR #19</text>
+<text class="repo" x="798" y="111" text-anchor="end">TheDanniCraft/widgetbee</text>
 </g>
 <g class="row" transform="translate(0 92)">
 <path class="rule" d="M42 82H798"/>
-<text class="event" x="42" y="111">🔀 Merged PR</text>
-<text class="repo" x="798" y="111" text-anchor="end">a private repository</text>
+<text class="event" x="42" y="111">🔀 Merged PR #18</text>
+<text class="repo" x="798" y="111" text-anchor="end">TheDanniCraft/widgetbee</text>
 </g>
 <g class="row" transform="translate(0 138)">
 <path class="rule" d="M42 82H798"/>
-<text class="event" x="42" y="111">📥 Opened PR</text>
-<text class="repo" x="798" y="111" text-anchor="end">a private repository</text>
+<text class="event" x="42" y="111">📥 Opened PR #19</text>
+<text class="repo" x="798" y="111" text-anchor="end">TheDanniCraft/widgetbee</text>
 </g>
 <g class="row" transform="translate(0 184)">
 <path class="rule" d="M42 82H798"/>
-<text class="event" x="42" y="111">🚀 Published release v1.2.0</text>
+<text class="event" x="42" y="111">📥 Opened PR #18</text>
 <text class="repo" x="798" y="111" text-anchor="end">TheDanniCraft/widgetbee</text>
 </g>
 

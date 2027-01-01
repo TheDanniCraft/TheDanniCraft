@@ -33,7 +33,7 @@ export function draw({ title }, isPhone) {
 // Stands between other pictures, so there is no line break around it.
 export function link({ title, url }) {
   const image = (name) => `./readme/images/${name}.svg`;
-  return `<a href="${escape(url)}"><picture><source media="(max-width: 767px)" srcset="${image('blog-phone')}"><img src="${image('blog')}" alt="${label}: ${escape(title)}" align="top"></picture></a>`;
+  return `<a href="${escape(url)}"><picture><source media="(max-width: 543px)" srcset="${image('blog-phone')}" width="320"><img src="${image('blog')}" width="66%" alt="${label}: ${escape(title)}" align="top"></picture></a>`;
 }
 
 export function update(readme, post) {

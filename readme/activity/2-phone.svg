@@ -14,27 +14,27 @@ text { fill: #140c13; } .repo { fill: #5b2a55; } .card { fill: #f6ede3; } .card,
 <text class="title" x="26" y="48">What I did last</text>
 <g class="row newest" transform="translate(0 0)">
 <path class="rule" d="M26 66H314"/>
-<text class="event" x="26" y="92">📝 Committed to fix/145-script-a…</text>
+<text class="event" x="26" y="92">🔀 Merged PR #210</text>
 <text class="repo" x="26" y="114">payloadbay/payloadbay</text>
 </g>
 <g class="row" transform="translate(0 62)">
 <path class="rule" d="M26 66H314"/>
-<text class="event" x="26" y="92">📝 Committed to master (3×)</text>
-<text class="repo" x="26" y="114">TheDanniCraft/TheDanniCraft</text>
+<text class="event" x="26" y="92">🚀 Published release v1.12.1</text>
+<text class="repo" x="26" y="114">TheDanniCraft/widgetbee</text>
 </g>
 <g class="row" transform="translate(0 124)">
 <path class="rule" d="M26 66H314"/>
-<text class="event" x="26" y="92">📝 Committed to feat/145-discard…</text>
-<text class="repo" x="26" y="114">payloadbay/payloadbay</text>
+<text class="event" x="26" y="92">🔀 Merged PR #37</text>
+<text class="repo" x="26" y="114">TheDanniCraft/widgetbee</text>
 </g>
 <g class="row" transform="translate(0 186)">
 <path class="rule" d="M26 66H314"/>
-<text class="event" x="26" y="92">📝 Committed to master (9×)</text>
-<text class="repo" x="26" y="114">TheDanniCraft/widgetbee</text>
+<text class="event" x="26" y="92">📥 Opened PR #211</text>
+<text class="repo" x="26" y="114">payloadbay/payloadbay</text>
 </g>
 <g class="row" transform="translate(0 248)">
 <path class="rule" d="M26 66H314"/>
-<text class="event" x="26" y="92">📝 Committed to feat/github-widg…</text>
+<text class="event" x="26" y="92">📥 Opened PR #37</text>
 <text class="repo" x="26" y="114">TheDanniCraft/widgetbee</text>
 </g>
 
